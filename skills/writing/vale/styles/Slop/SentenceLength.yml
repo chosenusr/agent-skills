@@ -1,0 +1,7 @@
+# Limit sentence length. Sources: references/rules.en.md (rule 4)
+extends: occurrence
+message: "Sentence exceeds 20 words. Split into two sentences."
+level: suggestion
+scope: sentence
+max: 20
+token: '[\p{L}\p{N}]+(?:[.-][\p{L}\p{N}]+)*'

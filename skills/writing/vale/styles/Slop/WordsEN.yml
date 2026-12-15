@@ -1,0 +1,33 @@
+# Sources: references/sources.md (Wikipedia "Signs of AI writing", unslop)
+extends: existence
+message: "'%s' usually says nothing. Be concrete or cut it."
+level: warning
+ignorecase: true
+tokens:
+  - additionally
+  - boast(s|ed|ing)?
+  - bolster(s|ed|ing)?
+  - crucial(ly)?
+  - delv(e|es|ed|ing)
+  - enduring
+  - foster(s|ed|ing)?
+  - garner(s|ed|ing)?
+  - groundbreaking
+  - interplay
+  - intricat(e|ely)
+  - intricacies
+  - leverag(e|es|ed|ing)
+  - meticulous(ly)?
+  - multifaceted
+  - nestled
+  - pivotal
+  - profound(ly)?
+  - renowned
+  - robust(ly|ness)?
+  - seamless(ly)?
+  - showcas(e|es|ed|ing)
+  - tapestry
+  - testament
+  - underscor(e|es|ed|ing)
+  - user-friendly
+  - vibrant

@@ -1,0 +1,31 @@
+# Sources: references/sources.md (Wikipedia "Signs of AI writing", unslop)
+extends: existence
+message: "Filler phrase '%s'. State it directly or cut it."
+level: warning
+ignorecase: true
+tokens:
+  - serv(e|es|ed|ing) as
+  - stand(s|ing)? as
+  - function(s|ed|ing)? as
+  - not just .{1,40}? but
+  - not only .{1,40}? but
+  - in order to
+  - as needed
+  - should handle
+  - as discussed
+  - experts (believe|argue)
+  - industry reports
+  - some critics argue
+  - set(s|ting)? the stage for
+  - in the heart of
+  - diverse array
+  - despite these challenges
+  - it is important to note( that)?
+  - in conclusion
+  - I hope this helps
+  - let me know
+  - as of my last knowledge update
+  - this page (describes|explains|shows|tells)
+  - this document (describes|explains|shows|tells)
+  - here you will find
+  - in this section,? we

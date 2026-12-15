@@ -1,0 +1,9 @@
+# Oberflächliche Partizip-Anhängsel am Satzende. Sources: references/rules.de.md (Regel 7, unslop)
+# ignorecase bleibt false, damit grossgeschriebene deutsche Substantive wie ", Highlighting" nicht treffen.
+extends: existence
+message: "Partizip-Anhängsel '%s'. Konkret in eigenem Satz sagen oder streichen."
+level: warning
+ignorecase: false
+nonword: true
+tokens:
+  - ',\s+(highlighting|ensuring|reflecting|demonstrating|emphasizing|illustrating|streamlining)\b'

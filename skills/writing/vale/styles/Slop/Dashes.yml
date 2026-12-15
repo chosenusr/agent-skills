@@ -1,0 +1,8 @@
+# Gedankenstrich als Satzzeichen. Sources: references/sources.md
+extends: existence
+message: "Gedankenstrich. Punkt oder Komma nehmen."
+level: suggestion
+nonword: true
+tokens:
+  - '\s[—–]\s'
+  - '\w—\w'
