@@ -1,0 +1,11 @@
+# Oberflächliche Nachsätze am Satzende, das deutsche Gegenstück zu ParticiplesEN.yml.
+# Sources: references/rules.de.md (Regel 7, unslop)
+extends: existence
+message: "Nachsatz '%s'. Konkret in eigenem Satz sagen oder streichen."
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - ',\s+wodurch\b'
+  - ',\s+was\s[^.,;:!?]{1,60}?\b(unterstreicht|verdeutlicht|hervorhebt|widerspiegelt|ermöglicht|sicherstellt|gewährleistet|verbessert|optimiert)\b'
+  - ',\s+und\s+(unterstreicht|verdeutlicht|gewährleistet|ermöglicht)\s+(so|somit|damit|dadurch)\b'

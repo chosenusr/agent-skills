@@ -9,11 +9,14 @@
 | `WordsEN.yml` | Empty English buzzwords (including inflections) | warning |
 | `PhrasesEN.yml` | English filler phrases, meta-talk, vague sources, chat leftovers | warning |
 | `ParticiplesEN.yml` | English trailing participle clauses after a comma | warning |
-| `WordsDE.yml` | German filler phrases, meta-talk, calques, vague sources (`ss` and `ß`) | warning |
+| `WordsDE.yml` | Empty German buzzwords (including inflections, `ss` and `ß`) | warning |
+| `PhrasesDE.yml` | German filler phrases, meta-talk, calques, vague sources, chat leftovers (`ss` and `ß`) | warning |
+| `TrailingClausesDE.yml` | German trailing clauses after a comma (`, was … verbessert`, `, wodurch`) | warning |
+| `Characters.yml` | Pictograph emojis and the English closing quote `”` | suggestion |
 | `Dashes.yml` | En-dash or em-dash punctuation | suggestion |
 | `SentenceLength.yml` | Sentences longer than 20 words (`occurrence`) | suggestion |
 
-Both word lists apply to every file, so a text in either language is checked.
+The English and German lists apply to every file, so a text in either language is checked. Status marks in tables, such as the check mark, stay allowed.
 
 Common technical words with high false-positive rates stay off the list: `key`, `enhance`, `align with`, `challenge`, `clearer`, `practical`, `matters`, `landscape`, and German `massgeblich`.
 

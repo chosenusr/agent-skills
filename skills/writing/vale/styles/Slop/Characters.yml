@@ -1,0 +1,10 @@
+# Zeichen, die in Sachtexten als Schmuck auffallen: Bild-Emojis und englische
+# typografische Anführungszeichen. Statuszeichen in Tabellen wie das Häkchen bleiben erlaubt.
+# Sources: references/sources.md (Wikipedia, unslop)
+extends: existence
+message: "Zeichen '%s'. Emoji streichen; Anführungszeichen der Sprache des Textes nehmen."
+level: suggestion
+nonword: true
+tokens:
+  - '[\x{1F300}-\x{1FAFF}\x{2728}\x{2B50}]'
+  - '\x{201D}'

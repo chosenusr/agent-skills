@@ -1,0 +1,47 @@
+# Deutsche Füllphrasen, Meta-Einleitungen, vage Quellen und Chat-Reste.
+# Sources: references/sources.md (eigene Liste, deutsche Entsprechungen der
+# Wikipedia- und unslop-Muster). Schweizer Schreibweise (ss) und ß beide erfasst.
+extends: existence
+message: "Füllphrase '%s'. Direkt sagen oder streichen."
+level: warning
+ignorecase: true
+tokens:
+  - spiel(t|en) eine (entscheidende|zentrale|wichtige|wesentliche) Rolle
+  - es ist wichtig zu (beachten|betonen|erwähnen)
+  - es ist erwähnenswert
+  - es sei darauf hingewiesen
+  - darüber hinaus
+  - nicht zuletzt
+  - auf ein neues Level
+  - wie besprochen
+  - bei Bedarf
+  - im Rahmen von
+  - in der heutigen .{1,30}? Welt
+  - im Herzen (von|der|des)
+  - trotz dieser Herausforderungen
+  - legt den Grundstein für
+  - eine (breite |grosse |große )?Vielzahl (von|an)
+  - nicht nur .{1,40}? sondern auch
+  - dien(t|en) als
+  - fungier(t|en) als
+  - stellt .{1,30}? dar
+  - zusammenfassend lä(ss|ß)t sich sagen
+  - abschlie(ss|ß)end lä(ss|ß)t sich sagen
+  - Experten (sind sich einig|meinen|empfehlen|gehen davon aus)
+  - Branchenberichte
+  - einige Kritiker (meinen|argumentieren)
+  - ich hoffe,? das hilft
+  - la(ss|ß)(t)? (es )?mich wissen
+  - (lass uns|tauchen wir) .{0,20}?eintauchen
+  - Stand meines (letzten )?Wissens
+  - Diese Seite (sagt|beschreibt|erklärt|zeigt)
+  - Dieses Dokument (sagt|beschreibt|erklärt|zeigt)
+  - In diesem Abschnitt
+  - Die Wörter dieser Doku
+  - im Checkout des Menschen
+  - Hier findest du
+  - Hier finden Sie
+  - So nennen wir
+  - Damit meinen wir
+  - kalt(er|en|em) Leser
+  - Rot-Prüfung

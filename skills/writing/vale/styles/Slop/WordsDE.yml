@@ -1,5 +1,5 @@
-# Sources: references/sources.md (eigene Liste, deutsche Entsprechungen
-# der Wikipedia- und unslop-Muster). Schweizer Schreibweise (ss) und ß beide erfasst.
+# Leere deutsche Schlagwörter. Sources: references/sources.md (eigene Liste, deutsche
+# Entsprechungen der Wikipedia- und unslop-Muster). Schweizer Schreibweise (ss) und ß beide erfasst.
 extends: existence
 message: "'%s' sagt meist nichts. Konkret werden oder streichen."
 level: warning
@@ -13,35 +13,20 @@ tokens:
   - innovativ(e|en|er|es)?
   - vielfältig(e|en|er|es)?
   - bahnbrechend(e|en|er|es)?
+  - wegweisend(e|en|er|es)?
+  - revolutionär(e|en|er|es)?
   - tiefgehend(e|en|er|es)?
+  - tiefgreifend(e|en|er|es)?
+  - facettenreich(e|en|er|es)?
+  - akribisch(e|en|er|es)?
+  - renommiert(e|en|er|es)?
+  - hochmodern(e|en|er|es)?
+  - benutzerfreundlich(e|en|er|es)?
+  - ma(ss|ß)geschneidert(e|en|er|es)?
   - robust(e|en|er|es)
   - Mehrwert(e|en|es|s)?
+  - Synergie(n)?
+  - Zusammenspiel(s)?
   - Game.?Changer
   - unterstreicht
   - verdeutlicht
-  - spielt eine (entscheidende|zentrale|wichtige) Rolle
-  - es ist wichtig zu beachten
-  - es sei darauf hingewiesen
-  - darüber hinaus
-  - auf ein neues Level
-  - wie besprochen
-  - im Rahmen von
-  - nicht nur .{1,40}? sondern auch
-  - dient als
-  - fungiert als
-  - stellt .{1,30}? dar
-  - zusammenfassend lä(ss|ß)t sich sagen
-  - abschlie(ss|ß)end lä(ss|ß)t sich sagen
-  - Experten (sind sich einig|meinen|gehen davon aus)
-  - Branchenberichte
-  - ich hoffe,? das hilft
-  - la(ss|ß)(t)? mich wissen
-  - Diese Seite (sagt|beschreibt|erklärt|zeigt)
-  - Dieses Dokument (sagt|beschreibt|erklärt|zeigt)
-  - Die Wörter dieser Doku
-  - im Checkout des Menschen
-  - Hier findest du
-  - So nennen wir
-  - Damit meinen wir
-  - kalt(er|en|em) Leser
-  - Rot-Prüfung
