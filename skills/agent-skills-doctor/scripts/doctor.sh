@@ -3,6 +3,8 @@
 set -u
 
 REPO="chosenusr/agent-skills"
+# A fixed version, so that a new release of the skills CLI never runs unseen.
+SKILLS_CLI="skills@1.11.0"
 here=$(cd "$(dirname "$0")" && pwd -P)
 root=$(cd "$here/../.." && pwd -P)
 mode=${1:-check}
@@ -38,8 +40,9 @@ check_update() {
   fi
 }
 
+# The output stays visible: it carries the security audits from skills.sh.
 install() {
-  npx -y skills add "$REPO" -g -a claude-code -a codex -a github-copilot -a kiro-cli -y </dev/null >/dev/null 2>&1
+  npx -y "$SKILLS_CLI" add "$REPO" -g -a claude-code -a codex -a github-copilot -a kiro-cli -y </dev/null
 }
 
 find_vale() {
@@ -102,7 +105,7 @@ check() {
 
 fix() {
   echo "Reinstalling the shared set from $REPO ..."
-  install || echo "The install failed. Run: npx skills add $REPO -g"
+  install || echo "The install failed. Run: npx $SKILLS_CLI add $REPO -g"
   for dir in "$root"/*/; do
     agy_link="$HOME/.gemini/config/skills/$(basename "$dir")"
     [ -L "$agy_link" ] && rm "$agy_link" && echo "Removed $agy_link"
@@ -115,7 +118,7 @@ case "$mode" in
   --fix) check; if [ "$failed" -ne 0 ]; then fix; echo; check; fi ;;
   --update)
     echo "Updating the shared set from $REPO ..."
-    install || echo "The update failed. Run: npx skills add $REPO -g"
+    install || echo "The update failed. Run: npx $SKILLS_CLI add $REPO -g"
     [ -x "$root/writing/scripts/setup-vale.sh" ] && "$root/writing/scripts/setup-vale.sh" >/dev/null
     check ;;
   *) echo "usage: doctor.sh [--fix|--update]" >&2; exit 2 ;;

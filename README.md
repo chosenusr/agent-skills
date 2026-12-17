@@ -11,10 +11,10 @@ Shared [Agent Skills](https://agentskills.io) for Claude Code, Codex, GitHub Cop
 
 ## Install
 
-The [`skills` CLI](https://skills.sh/docs) installs the set once per machine. It needs Node.js 22.20 or later.
+The [`skills` CLI](https://skills.sh/docs) installs the set once per machine. It needs Node.js 22.20 or later. The commands name a fixed CLI version, so that a new release never runs unseen. `doctor.sh` uses the same version.
 
 ```sh
-npx skills add chosenusr/agent-skills -g -a claude-code -a codex -a github-copilot -a kiro-cli -y
+npx skills@1.11.0 add chosenusr/agent-skills -g -a claude-code -a codex -a github-copilot -a kiro-cli -y
 ```
 
 The copy sits in `~/.agents/skills/`. Codex, Copilot CLI, and Antigravity read that folder directly. Claude Code and Kiro CLI get a link in their own skill folder.
@@ -38,7 +38,7 @@ The script checks Node.js, the skill folders, the links for Claude Code and Kiro
 ## Update
 
 ```sh
-npx skills update -g
+npx skills@1.11.0 update -g
 ```
 
 ## Vale style of the `writing` skill
