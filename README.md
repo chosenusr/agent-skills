@@ -6,8 +6,8 @@ Shared [Agent Skills](https://agentskills.io) for Claude Code, Codex, GitHub Cop
 
 | Skill | Purpose |
 |---|---|
-| [`writing`](skills/writing/SKILL.md) | Anti-slop writing rules in English and German, with a Vale style and lint scripts |
-| [`agent-skills-doctor`](skills/agent-skills-doctor/SKILL.md) | Checks and repairs the install of this set on a machine |
+| [`yaide-writing`](skills/yaide-writing/SKILL.md) | Anti-slop writing rules in English and German, with a Vale style and lint scripts |
+| [`yaide-agent-skills-doctor`](skills/yaide-agent-skills-doctor/SKILL.md) | Checks and repairs the install of this set on a machine |
 
 ## Install
 
@@ -30,7 +30,7 @@ copilot --add-dir ~/.agents/skills
 ## Check and repair
 
 ```sh
-~/.agents/skills/agent-skills-doctor/scripts/doctor.sh --fix
+~/.agents/skills/yaide-agent-skills-doctor/scripts/doctor.sh --fix
 ```
 
 The script checks Node.js, the skill folders, the links for Claude Code and Kiro CLI, and the Vale style. `--fix` repairs what failed, and `--update` pulls the newest state first.
@@ -41,10 +41,10 @@ The script checks Node.js, the skill folders, the links for Claude Code and Kiro
 npx skills@1.11.0 update -g
 ```
 
-## Vale style of the `writing` skill
+## Vale style of the `yaide-writing` skill
 
 ```sh
-~/.agents/skills/writing/scripts/setup-vale.sh
+~/.agents/skills/yaide-writing/scripts/setup-vale.sh
 ```
 
 The script links the `Slop` style into the default styles folder of Vale. A project then needs only this `.vale.ini`:

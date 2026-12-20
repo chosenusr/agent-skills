@@ -86,7 +86,7 @@ check() {
     fi
   done
 
-  if [ -d "$root/writing" ]; then
+  if [ -d "$root/yaide-writing" ]; then
     vale=$(find_vale)
     if [ -z "$vale" ]; then
       bad "Vale is not installed (https://vale.sh/docs/install)"
@@ -110,7 +110,7 @@ fix() {
     agy_link="$HOME/.gemini/config/skills/$(basename "$dir")"
     [ -L "$agy_link" ] && rm "$agy_link" && echo "Removed $agy_link"
   done
-  [ -x "$root/writing/scripts/setup-vale.sh" ] && "$root/writing/scripts/setup-vale.sh"
+  [ -x "$root/yaide-writing/scripts/setup-vale.sh" ] && "$root/yaide-writing/scripts/setup-vale.sh"
 }
 
 case "$mode" in
@@ -119,7 +119,7 @@ case "$mode" in
   --update)
     echo "Updating the shared set from $REPO ..."
     install || echo "The update failed. Run: npx $SKILLS_CLI add $REPO -g"
-    [ -x "$root/writing/scripts/setup-vale.sh" ] && "$root/writing/scripts/setup-vale.sh" >/dev/null
+    [ -x "$root/yaide-writing/scripts/setup-vale.sh" ] && "$root/yaide-writing/scripts/setup-vale.sh" >/dev/null
     check ;;
   *) echo "usage: doctor.sh [--fix|--update]" >&2; exit 2 ;;
 esac
