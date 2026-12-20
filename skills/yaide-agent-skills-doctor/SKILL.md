@@ -1,5 +1,5 @@
 ---
-name: agent-skills-doctor
+name: yaide-agent-skills-doctor
 description: Check and repair the install of the shared agent skills on this machine (skill folders, harness links, Vale style). Use when a shared skill is missing in a harness, when Vale cannot find the Slop style, or after setting up a new machine.
 ---
 

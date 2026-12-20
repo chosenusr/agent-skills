@@ -1,5 +1,5 @@
 ---
-name: writing
+name: yaide-writing
 description: Apply the anti-slop writing rules when writing or reviewing text for humans (docs, specs, ADRs, merge request descriptions, reports), in English or German. Use before committing docs or posting merge request text.
 ---
 
